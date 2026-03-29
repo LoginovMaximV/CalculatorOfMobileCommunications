@@ -1,0 +1,58 @@
+[
+  {
+    "name": "СберМобайл Старт",
+    "base_price_rub": 390.0,
+    "included_minutes": 300,
+    "included_gb": 20.0,
+    "included_sms": 50,
+    "price_per_minute_over_rub": 2.5,
+    "price_per_gb_over_rub": 95.0,
+    "price_per_sms_over_rub": 3.0,
+    "roaming_monthly_rub": 490.0,
+    "music_monthly_rub": 169.0,
+    "cinema_monthly_rub": 299.0,
+    "antivirus_monthly_rub": 99.0
+  },
+  {
+    "name": "СберМобайл Макс",
+    "base_price_rub": 790.0,
+    "included_minutes": 1200,
+    "included_gb": 50.0,
+    "included_sms": 300,
+    "price_per_minute_over_rub": 1.9,
+    "price_per_gb_over_rub": 110.0,
+    "price_per_sms_over_rub": 2.0,
+    "roaming_monthly_rub": 390.0,
+    "music_monthly_rub": 169.0,
+    "cinema_monthly_rub": 299.0,
+    "antivirus_monthly_rub": 99.0
+  },
+  {
+    "name": "Yota Простой",
+    "base_price_rub": 550.0,
+    "included_minutes": 400,
+    "included_gb": 30.0,
+    "included_sms": 100,
+    "price_per_minute_over_rub": 2.0,
+    "price_per_gb_over_rub": 115.0,
+    "price_per_sms_over_rub": 2.5,
+    "roaming_monthly_rub": 550.0,
+    "music_monthly_rub": 149.0,
+    "cinema_monthly_rub": 349.0,
+    "antivirus_monthly_rub": 129.0
+  },
+  {
+    "name": "МегаФон Лайт",
+    "base_price_rub": 450.0,
+    "included_minutes": 200,
+    "included_gb": 20.0,
+    "included_sms": 0,
+    "price_per_minute_over_rub": 3.0,
+    "price_per_gb_over_rub": 125.0,
+    "price_per_sms_over_rub": 3.5,
+    "roaming_monthly_rub": 600.0,
+    "music_monthly_rub": 179.0,
+    "cinema_monthly_rub": 279.0,
+    "antivirus_monthly_rub": 89.0
+  }
+]
